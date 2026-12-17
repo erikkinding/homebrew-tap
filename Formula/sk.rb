@@ -1,25 +1,25 @@
 class Sk < Formula
   desc "Switch Kontext - quickly move between Kubernetes contexts and namespaces"
   homepage "https://github.com/erikkinding/sk"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/erikkinding/sk/releases/download/v0.5.0/sk_darwin_arm64.tar.gz"
-      sha256 "8855de58696bfc41446b1c6ef2270a4f496677154d23264ef4c8f5025b93213a"
+      url "https://github.com/erikkinding/sk/releases/download/v0.5.1/sk_darwin_arm64.tar.gz"
+      sha256 "b22e5f56c8fc50632ba984db98e649bbc6f02a968397978f56313d46d319b986"
     end
 
     on_intel do
-      url "https://github.com/erikkinding/sk/releases/download/v0.5.0/sk_darwin_amd64.tar.gz"
-      sha256 "1b2206262e3ecd11851ff83f6d82b129f4650d7a932246c165fc10f9a88a0da0"
+      url "https://github.com/erikkinding/sk/releases/download/v0.5.1/sk_darwin_amd64.tar.gz"
+      sha256 "433328821b14f43a728d2dc30718bf0c810ab793d8a9a10639c2e8f9ebd234c3"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/erikkinding/sk/releases/download/v0.5.0/sk_linux_amd64.tar.gz"
-      sha256 "b0daed209b4f53d7c49d21b3c3ba83dfad67fb5ff12669004e9fe7e2fce6eca1"
+      url "https://github.com/erikkinding/sk/releases/download/v0.5.1/sk_linux_amd64.tar.gz"
+      sha256 "63cd0aba3212bbe45774f5cccec54978d4d2f3a465610d5ed675380d24617e8b"
     end
   end
 
